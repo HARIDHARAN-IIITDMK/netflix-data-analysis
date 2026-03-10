@@ -26,4 +26,4 @@ Netflix dataset downloaded from Kaggle.
 - Drama is the most common genre.
 
 ## Author
-Your Name
+Haridharan Shankar
